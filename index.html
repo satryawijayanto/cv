@@ -86,6 +86,15 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 @media(max-width:576px){.selected-projects .project-card{padding:.85rem .9rem}}
 @media(prefers-reduced-motion:reduce){.selected-projects .project-card,.selected-projects .project-card h5{transition:none!important;transform:none!important}}
 @media print{.selected-projects .project-card{background:#fff!important;box-shadow:none!important;transform:none!important;border:0;border-left:2px solid #967640;break-inside:avoid;padding:.35rem .75rem}.selected-projects .project-card h5,.selected-projects .project-card p{color:#222!important}}
+
+/* Skill chips: subtle, non-interactive hover feedback without layout shifts. */
+.skills li{position:relative;box-sizing:border-box;border:1px solid transparent;cursor:default;transition:transform .25s ease,background-color .25s ease,border-color .25s ease,box-shadow .25s ease,color .25s ease}
+@media(hover:hover) and (pointer:fine){
+  .skills li:hover{z-index:1;transform:translateY(-2px) scale(1.025);background:#faf8f4;border-color:#967640;color:#443922;box-shadow:0 3px 9px #00000015}
+  .dark-mode .skills li:hover{background:#36332f;border-color:#bda36b;color:#eeeae3;box-shadow:0 3px 9px #0004}
+}
+@media(prefers-reduced-motion:reduce){.skills li{transition:none!important;transform:none!important}}
+@media print{.skills li{transition:none!important;transform:none!important;box-shadow:none!important;border-color:transparent!important}}
 </style></head><body>
 <button class="toggle-darkmode" type="button" aria-pressed="false">🌗 Toggle Dark Mode</button>
 <div class="container mt-4" data-aos="fade-in"><div class="hero text-center" data-aos="zoom-in"><h1>Satrya Agung Wijayanto</h1><h4>Senior Infrastructure Architect</h4><p>Infrastructure Architecture · Reliability · Security · Automation</p><p>Bekasi, West Java, Indonesia</p><p>📞 <a href="https://wa.me/6287775995075" target="_blank" rel="noopener noreferrer">6287775995075</a> | ✉️ <a href="mailto:satryaagung@yahoo.com">satryaagung@yahoo.com</a></p><p><a href="https://www.linkedin.com/in/satryawijayanto" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p></div>
