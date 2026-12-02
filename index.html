@@ -95,6 +95,36 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 }
 @media(prefers-reduced-motion:reduce){.skills li{transition:none!important;transform:none!important}}
 @media print{.skills li{transition:none!important;transform:none!important;box-shadow:none!important;border-color:transparent!important}}
+
+/* Executive Dark: graphite surfaces, champagne accents, warm readable text. */
+body.dark-mode{--ed-bg:#191b1e;--ed-surface:#25282c;--ed-chip:#292c30;--ed-border:#484b50;--ed-text:#ece8e0;--ed-secondary:#d3cec4;--ed-muted:#bdb7ac;--ed-gold:#e0c89b;--ed-hover:#34312b;background:var(--ed-bg);color:var(--ed-text);color-scheme:dark}
+.dark-mode .hero{background:var(--ed-surface);color:var(--ed-text);border:1px solid var(--ed-border)}
+.dark-mode .hero h1{color:var(--ed-text)}
+.dark-mode .hero h4{color:var(--ed-gold)}
+.dark-mode .hero p{color:var(--ed-secondary)}
+.dark-mode .hero a:hover,.dark-mode .hero h1:hover,.dark-mode .hero h4:hover{color:var(--ed-gold)!important}
+.dark-mode .hero .btn-outline-light{border-color:var(--ed-gold)}
+.dark-mode .hero .btn-outline-light:hover{background:var(--ed-gold);color:var(--ed-bg)!important}
+.dark-mode .section-title{color:var(--ed-gold);border-color:var(--ed-border)}
+.dark-mode h5,.dark-mode summary{color:var(--ed-text)}
+.dark-mode .text-muted{color:var(--ed-muted)!important}
+.dark-mode .timeline{--tl-line:#55534e;--tl-gold:var(--ed-gold);--tl-text:var(--ed-text);--tl-muted:var(--ed-gold);--tl-card:var(--ed-surface);--tl-hover:var(--ed-hover)}
+.dark-mode .entry-details{color:var(--ed-secondary);border-color:var(--ed-border)}
+.dark-mode .executive-item,.dark-mode .selected-projects .project-card{background:var(--ed-surface);border-color:var(--ed-border)}
+.dark-mode .executive-item{border-top-color:var(--ed-gold)}
+.dark-mode .selected-projects .project-card{border-left-color:var(--ed-gold)}
+.dark-mode .executive-item strong,.dark-mode .selected-projects .project-card h5{color:var(--ed-text)}
+.dark-mode .executive-item p,.dark-mode .selected-projects .project-card p{color:var(--ed-secondary)}
+.dark-mode .skills li{background:var(--ed-chip);color:#ddd8cd;border-color:var(--ed-border)}
+.dark-mode .toggle-darkmode{background:var(--ed-surface);color:var(--ed-gold);box-shadow:inset 0 0 0 1px var(--ed-border);cursor:pointer}
+.dark-mode .hero a:focus-visible,.dark-mode .toggle-darkmode:focus-visible,.dark-mode .timeline-item summary:focus-visible{outline-color:var(--ed-gold)}
+@media(hover:hover) and (pointer:fine){
+  .dark-mode .skills li:hover{background:var(--ed-hover);border-color:var(--ed-gold);color:var(--ed-gold)}
+  .dark-mode .selected-projects .project-card:hover{background:var(--ed-hover);border-left-color:var(--ed-gold)}
+  .dark-mode .selected-projects .project-card:hover h5{color:var(--ed-gold)}
+  .dark-mode .toggle-darkmode:hover{background:var(--ed-hover);box-shadow:inset 0 0 0 1px var(--ed-gold)}
+}
+@media print{body.dark-mode{color-scheme:light;background:#fff!important;color:#222!important}.dark-mode .hero,.dark-mode .executive-item,.dark-mode .selected-projects .project-card,.dark-mode .timeline .timeline-item,.dark-mode .skills li{background:#fff!important;color:#222!important;box-shadow:none!important;border-color:#bbb!important}.dark-mode .hero h1,.dark-mode .hero h4,.dark-mode .hero p,.dark-mode .section-title,.dark-mode h5,.dark-mode .entry-details,.dark-mode .timeline .timeline-item summary,.dark-mode .text-muted,.dark-mode .executive-item strong,.dark-mode .executive-item p,.dark-mode .selected-projects .project-card h5,.dark-mode .selected-projects .project-card p{color:#222!important}}
 </style></head><body>
 <button class="toggle-darkmode" type="button" aria-pressed="false">🌗 Toggle Dark Mode</button>
 <div class="container mt-4" data-aos="fade-in"><div class="hero text-center" data-aos="zoom-in"><h1>Satrya Agung Wijayanto</h1><h4>Senior Infrastructure Architect</h4><p>Infrastructure Architecture · Reliability · Security · Automation</p><p>Bekasi, West Java, Indonesia</p><p>📞 <a href="https://wa.me/6287775995075" target="_blank" rel="noopener noreferrer">6287775995075</a> | ✉️ <a href="mailto:satryaagung@yahoo.com">satryaagung@yahoo.com</a></p><p><a href="https://www.linkedin.com/in/satryawijayanto" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p></div>
