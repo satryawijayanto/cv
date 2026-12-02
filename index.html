@@ -10,6 +10,31 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 
 /* Local layout safeguards, including when external stylesheets are unavailable. */
 *,*::before,*::after{box-sizing:border-box}.container{max-width:1100px}.hero a,.skills li,.timeline-item summary{overflow-wrap:anywhere}.skills li{max-width:100%}@media(max-width:576px){.container{margin-top:3.5rem!important;padding:0 .5rem}.timeline{margin-left:8px}.timeline-item{margin-left:.5rem;padding:1rem}.timeline-item:before{left:-21px}.toggle-darkmode{right:10px}.hero h1{font-size:1.65rem}.hero h4{font-size:1.15rem}}
+
+/* CV 2026: restrained, recruiter-friendly micro-interactions. */
+.hero h1,.hero h4{display:table;max-width:100%;margin-left:auto;margin-right:auto;overflow-wrap:anywhere}
+.hero h1,.hero h4,.hero a{transition:transform .28s cubic-bezier(.2,.75,.25,1),color .25s ease,background-color .25s ease}
+.timeline-item{transition:transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .28s ease,background-color .25s ease,border-color .25s ease}
+.timeline-item::before{transition:background-color .25s ease,box-shadow .25s ease}
+.timeline-item summary{padding:.2rem 0;transition:color .25s ease;line-height:1.5}
+.timeline-item summary::marker{color:#0d6efd}
+.timeline-item details[open]>summary{color:#1956a6}
+.dark-mode .timeline-item summary{color:#9cdcfe}
+.dark-mode .timeline-item summary::marker,.dark-mode .timeline-item details[open]>summary{color:#8fc5ff}
+.timeline-item details[open]>.entry-details{animation:cv-detail-enter .28s ease-out both}
+@keyframes cv-detail-enter{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.hero a:focus-visible,.timeline-item summary:focus-visible,.toggle-darkmode:focus-visible{outline:2px solid #368cff;outline-offset:4px;border-radius:3px}
+@media (hover:hover) and (pointer:fine){
+  .hero h1:hover{transform:scale(1.035)}
+  .hero h4:hover,.hero a:hover{transform:scale(1.025)}
+  .timeline-item:hover{transform:translateY(-2px);box-shadow:0 8px 22px #172d501a;border-left-color:#367ed9}
+  .timeline-item:hover::before{background:#367ed9;box-shadow:0 0 0 4px #367ed926}
+  .timeline-item summary:hover{color:#1956a6}
+  .dark-mode .timeline-item:hover{border-left-color:#8fc5ff;box-shadow:0 8px 22px #0005}
+  .dark-mode .timeline-item summary:hover{color:#c6e1ff}
+}
+@media (prefers-reduced-motion:reduce){.hero h1,.hero h4,.hero a,.timeline-item,.timeline-item::before,.timeline-item summary,.timeline-item details[open]>.entry-details{transition:none!important;animation:none!important;transform:none!important}[data-aos]{transition:none!important;transform:none!important;opacity:1!important}}
+@media print{.hero h1,.hero h4,.hero a,.timeline-item,.timeline-item::before,.timeline-item summary,.timeline-item details[open]>.entry-details{transition:none!important;animation:none!important;transform:none!important;box-shadow:none!important}.timeline-item details[open]>summary{color:#212529!important}[data-aos]{opacity:1!important;transform:none!important}}
 </style></head><body>
 <button class="toggle-darkmode" type="button" aria-pressed="false">🌗 Toggle Dark Mode</button>
 <div class="container mt-4" data-aos="fade-in"><div class="hero text-center" data-aos="zoom-in"><h1>Satrya Agung Wijayanto</h1><h4>Senior Infrastructure Architect</h4><p>Infrastructure Architecture · Reliability · Security · Automation</p><p>Bekasi, West Java, Indonesia</p><p>📞 <a href="https://wa.me/6287775995075" target="_blank" rel="noopener noreferrer">6287775995075</a> | ✉️ <a href="mailto:satryaagung@yahoo.com">satryaagung@yahoo.com</a></p><p><a href="https://www.linkedin.com/in/satryawijayanto" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p></div>
