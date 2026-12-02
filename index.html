@@ -74,6 +74,18 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 .dark-mode .executive-item p{color:#d4d4d4}
 @media(max-width:768px){.executive-grid{grid-template-columns:1fr}}
 @media print{.executive-grid{display:block}.executive-item{box-shadow:none;border:0;border-left:2px solid #967640;margin:.35rem 0;padding:.25rem .75rem;break-inside:avoid}.executive-item strong,.executive-item p{color:#222!important}}
+
+/* Selected projects: restrained editorial layout, no hidden content. */
+.selected-projects .project-card{background:#fff;border:1px solid #e0ddd6;border-left:3px solid #967640;border-radius:6px;padding:1rem 1.2rem;margin:.8rem 0;min-width:0;box-shadow:0 2px 8px #0000000b;transition:transform .24s ease,box-shadow .24s ease,background-color .24s ease,border-color .24s ease}
+.selected-projects .project-card h5{color:#30343b;margin:0 0 .45rem;line-height:1.45;overflow-wrap:anywhere;transition:color .24s ease}
+.selected-projects .project-card p{margin:0;color:#555;line-height:1.65;overflow-wrap:anywhere}
+.dark-mode .selected-projects .project-card{background:#2d2d2d;border-color:#59534a;border-left-color:#bda36b}
+.dark-mode .selected-projects .project-card h5{color:#eeeae3}
+.dark-mode .selected-projects .project-card p{color:#d4d4d4}
+@media(hover:hover) and (pointer:fine){.selected-projects .project-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #00000012;background:#faf8f4;border-left-color:#74603d}.selected-projects .project-card:hover h5{color:#74603d}.dark-mode .selected-projects .project-card:hover{background:#36332f;border-left-color:#d5bd88;box-shadow:0 6px 18px #0004}.dark-mode .selected-projects .project-card:hover h5{color:#d5bd88}}
+@media(max-width:576px){.selected-projects .project-card{padding:.85rem .9rem}}
+@media(prefers-reduced-motion:reduce){.selected-projects .project-card,.selected-projects .project-card h5{transition:none!important;transform:none!important}}
+@media print{.selected-projects .project-card{background:#fff!important;box-shadow:none!important;transform:none!important;border:0;border-left:2px solid #967640;break-inside:avoid;padding:.35rem .75rem}.selected-projects .project-card h5,.selected-projects .project-card p{color:#222!important}}
 </style></head><body>
 <button class="toggle-darkmode" type="button" aria-pressed="false">🌗 Toggle Dark Mode</button>
 <div class="container mt-4" data-aos="fade-in"><div class="hero text-center" data-aos="zoom-in"><h1>Satrya Agung Wijayanto</h1><h4>Senior Infrastructure Architect</h4><p>Infrastructure Architecture · Reliability · Security · Automation</p><p>Bekasi, West Java, Indonesia</p><p>📞 <a href="https://wa.me/6287775995075" target="_blank" rel="noopener noreferrer">6287775995075</a> | ✉️ <a href="mailto:satryaagung@yahoo.com">satryaagung@yahoo.com</a></p><p><a href="https://www.linkedin.com/in/satryawijayanto" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p></div>
@@ -102,18 +114,18 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 <li class="timeline-item"><details><summary>Network Engineer – <strong>PT. XL-Axiata Tbk</strong> <span class="text-muted">(Nov 2012 – May 2014)</span></summary><div class="entry-details"><ul><li>Handled network performance tuning and efficiency improvements.</li><li>Led projects with three team members, supporting 10+ clients.</li><li>Designed L2/L3 switches using Cisco, Juniper and Fibridge hardware.</li><li>Coordinated vendor support and hardware replacements.</li><li>Performed Layer 1 and 2 troubleshooting and security patching.</li><li>Wrote performance reports and responded to assurance alerts.</li></ul></div></details></li>
 </ul></div>
 <!-- Selected Projects 2026 -->
-<div class="cv-section" data-aos="fade-up">
+<div class="cv-section selected-projects" data-aos="fade-up">
   <h3 class="section-title">Selected Projects &amp; Strategic Achievements</h3>
-  <h5>Enterprise Platform Reliability — Production</h5>
-  <p>Supported redundant application services, load balancing, database replication, cache availability and monitoring for mission-critical enterprise applications.</p>
-  <h5>Database Incident Recovery — Production</h5>
-  <p>Investigated a Percona MySQL Group Replication incident and restored a three-member cluster to an online topology with one primary and two secondaries. Focused on controlled recovery, replication health and operational risk.</p>
-  <h5>Private Cloud &amp; Platform Engineering</h5>
-  <p>Worked on Proxmox virtualization, backup integration, container platforms and Ansible-based provisioning. Used lab environments to validate distributed services and deployment approaches.</p>
-  <h5>Infrastructure Security &amp; Observability</h5>
-  <p>Worked with identity-aware access, network segmentation, system hardening, Prometheus, Grafana and Loki. Evaluated Wazuh vulnerability monitoring and secure connectivity in lab environments.</p>
-  <h5>AI-Assisted Infrastructure Recovery — Prototype</h5>
-  <p>Initiated an intelligent operations prototype integrating incident visibility, recovery workflows, approval gates, role-based access and audit trails. Explored GPU-backed self-hosted language models for operational analysis. Prototype work, not a production deployment.</p>
+  <article class="project-card"><h5>Enterprise Platform Reliability — Production</h5>
+  <p>Supported redundant application services, load balancing, database replication, cache availability and monitoring for mission-critical enterprise applications.</p></article>
+  <article class="project-card"><h5>Database Incident Recovery — Production</h5>
+  <p>Investigated a Percona MySQL Group Replication incident and restored a three-member cluster to an online topology with one primary and two secondaries. Focused on controlled recovery, replication health and operational risk.</p></article>
+  <article class="project-card"><h5>Private Cloud &amp; Platform Engineering</h5>
+  <p>Worked on Proxmox virtualization, backup integration, container platforms and Ansible-based provisioning. Used lab environments to validate distributed services and deployment approaches.</p></article>
+  <article class="project-card"><h5>Infrastructure Security &amp; Observability</h5>
+  <p>Worked with identity-aware access, network segmentation, system hardening, Prometheus, Grafana and Loki. Evaluated Wazuh vulnerability monitoring and secure connectivity in lab environments.</p></article>
+  <article class="project-card"><h5>AI-Assisted Infrastructure Recovery — Prototype</h5>
+  <p>Initiated an intelligent operations prototype integrating incident visibility, recovery workflows, approval gates, role-based access and audit trails. Explored GPU-backed self-hosted language models for operational analysis. Prototype work, not a production deployment.</p></article>
 </div>
 
 
