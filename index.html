@@ -63,10 +63,28 @@ body{background:#f8f9fa;color:#212529;font-family:'Segoe UI',Tahoma,Geneva,Verda
 }
 @media(prefers-reduced-motion:reduce){.timeline .timeline-item summary::after,.timeline details::details-content{transition:none!important}}
 @media print{.timeline .timeline-item summary::after{display:none}.timeline details::details-content{transition:none!important}.timeline details[open]::details-content{height:auto;opacity:1}.timeline .timeline-item details[open]>summary{color:#212529!important}}
+
+/* Executive highlights: static, accessible, recruiter-facing summary. */
+.executive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.executive-item{padding:1rem 1.1rem;border:1px solid #e0ddd6;border-top:2px solid #967640;border-radius:8px;background:#fff;min-width:0;box-shadow:0 2px 8px #0000000b}
+.executive-item strong{display:block;font-size:1.05rem;color:#30343b;line-height:1.45;margin-bottom:.35rem}
+.executive-item p{margin:0;color:#555;font-size:.93rem;line-height:1.55;overflow-wrap:anywhere}
+.dark-mode .executive-item{background:#2d2d2d;border-color:#59534a;border-top-color:#bda36b}
+.dark-mode .executive-item strong{color:#eeeae3}
+.dark-mode .executive-item p{color:#d4d4d4}
+@media(max-width:768px){.executive-grid{grid-template-columns:1fr}}
+@media print{.executive-grid{display:block}.executive-item{box-shadow:none;border:0;border-left:2px solid #967640;margin:.35rem 0;padding:.25rem .75rem;break-inside:avoid}.executive-item strong,.executive-item p{color:#222!important}}
 </style></head><body>
 <button class="toggle-darkmode" type="button" aria-pressed="false">🌗 Toggle Dark Mode</button>
 <div class="container mt-4" data-aos="fade-in"><div class="hero text-center" data-aos="zoom-in"><h1>Satrya Agung Wijayanto</h1><h4>Senior Infrastructure Architect</h4><p>Infrastructure Architecture · Reliability · Security · Automation</p><p>Bekasi, West Java, Indonesia</p><p>📞 <a href="https://wa.me/6287775995075" target="_blank" rel="noopener noreferrer">6287775995075</a> | ✉️ <a href="mailto:satryaagung@yahoo.com">satryaagung@yahoo.com</a></p><p><a href="https://www.linkedin.com/in/satryawijayanto" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p></div>
-<div class="quote-box" data-aos="fade-up"><strong>“Saya bukan hanya membangun sistem, saya membangun fondasi kepercayaan antara teknologi dan bisnis.”</strong><p class="mb-0 text-muted">– Satrya Agung Wijayanto</p></div>
+<section class="cv-section executive-highlights" aria-labelledby="executive-highlights-title">
+<h3 class="section-title" id="executive-highlights-title">Executive Highlights</h3>
+<div class="executive-grid">
+<div class="executive-item"><strong>14+ years</strong><p>Enterprise infrastructure, networking, reliability and security.</p></div>
+<div class="executive-item"><strong>Production platform modernization</strong><p>Architected hybrid OpenStack and bare-metal Kubernetes infrastructure for telecommunications workloads.</p></div>
+<div class="executive-item"><strong>Business continuity</strong><p>Led disaster recovery architecture and restored a three-member production database cluster to an online topology.</p></div>
+</div>
+</section>
 
 <!-- Career Objective -->
 <div class="cv-section" data-aos="fade-up">
